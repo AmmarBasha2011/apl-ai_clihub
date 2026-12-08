@@ -1,0 +1,20 @@
+{
+  "name": "ai_clihub",
+  "package": "ai-clihub",
+  "version": "1.0.0",
+  "title": "مكتبة ai_clihub للغة APL",
+  "description": "مكتبة clihub للغة APL. كلمات عربية للغة APL تلف حزمة clihub.",
+  "entry": "ai_clihub_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ai-clihub"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ai_clihub"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ai_clihub"
+}
