@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ai_clihub للغة APL
 
 مكتبة clihub للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `clihub`.
